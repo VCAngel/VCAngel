@@ -8,7 +8,7 @@ vcangel@github ~ % fastfetch --config about
 
 ```yaml
 Location: Chihuahua, Mexico (UTC-6)
-Uptime: 26 years, 1 months, -7 days
+Uptime: 26 years, 1 months, -6 days
 OS: Arch Linux (btw)
 Skills:
   Languages: [ Typescript, Python, Java ]
