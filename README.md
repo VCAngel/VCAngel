@@ -1,12 +1,12 @@
-```zsh
+<pre lang="zsh">
 vcangel@github ~ % fastfetch --config about
-```
+</pre>
 
 <a href="https://www.youtube.com/watch?v=UPrQdaixz-4">
 <img width="24%" align="left" src="https://github.com/VCAngel/VCAngel/assets/42756104/ddab01c4-602d-4bbb-a13f-5a59087755c5" alt="phrog" />
 </a>
 
-```yaml
+<pre lang="yaml">
 Location: Chihuahua, Mexico (UTC-6)
 Uptime: 26 years, 1 months, 6 days
 OS: Arch Linux (btw)
@@ -17,10 +17,10 @@ Skills:
   Tools: [ Linux, Nvim, Git, Docker ]
 Learning: [ Rust 🦀, Lua 🪨 ]
 Interests: [ Open Source, Music, Gaming, Phrogs, Space ]
-Status: I do my best! ( ˙꒳˙ )
-```
+Status: locked-in, high energy
+</pre>
 
----
+<hr>
 
 <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=dedoloco321&redirect=true">
 <img width="30%" align="left" src="https://spotify-github-profile.kittinanx.com/api/view?uid=dedoloco321&cover_image=true&theme=natemoo-re&bar_color=99c1f1&bar_color_cover=true" />
