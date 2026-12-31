@@ -26,6 +26,6 @@ Status: locked-in, high energy
 <img width="30%" align="left" src="https://spotify-github-profile.kittinanx.com/api/view?uid=dedoloco321&cover_image=true&theme=natemoo-re&bar_color=99c1f1&bar_color_cover=true" />
 </a>
 
-<a href="https://youtube.com/shorts/zgRRBK1LG5A?si=7d3rqLndY9-dL9h6">
-  <img src="https://github.com/user-attachments/assets/0a85e0b7-1af4-412b-8360-ea7d9b979236" width="15%" align="right" />
+<a href="https://www.youtube.com/watch?v=igOzvDPG2_s">
+  <img src="https://media.tenor.com/qv9AZ2UJkCAAAAAj/funky-cirno.gif" width="8%" align="right" />
 </a>
